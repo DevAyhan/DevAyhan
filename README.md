@@ -9,13 +9,12 @@ files, specs, a permission policy, and a CI result as the gate on anything an ag
 
 ### Here
 
-- **[Settleday](https://github.com/DevAyhan/Settleday)** — iOS payment reminder app, designed and
-  built solo. SwiftUI, SwiftData, StoreKit 2, CloudKit, a local Swift package for the domain layer
-  whose boundary the compiler enforces, Swift 6 strict concurrency (complete), 191 automated tests
-  and GitHub Actions on every push.
 - **[coffas-waiter-rn](https://github.com/DevAyhan/coffas-waiter-rn)** — React Native port of a
   restaurant POS, offline-first order taking.
 
-Most of my other recent work is in private repositories.
+My iOS work lives in private repositories, including an App Store release going out now: a
+payment reminder app built solo in SwiftUI and SwiftData, with a local Swift package for the
+domain layer, Swift 6 strict concurrency, 191 automated tests and GitHub Actions on every push.
+Happy to walk through it.
 
 [LinkedIn](https://www.linkedin.com/in/ayhanyilmazdev)
